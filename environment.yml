@@ -3,10 +3,11 @@ channels:
   - conda-forge
   - defaults
 dependencies:
-  - python>=3.12
+  - "python>=3.12,<3.15"
   - nuitka>=4.3.5
   - numpy>=1.26.3
-  - opencv>=4.9.0
+  - "opencv >=4.9.0,<5 *headless*"
+  - "libblas=*=*openblas"
   - ordered-set>=4.1.0
   - pillow>=13.0.0
   - platformdirs>=4.1.0

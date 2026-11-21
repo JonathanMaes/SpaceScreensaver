@@ -14,6 +14,6 @@ if not exist "%TKFILEBROWSER_IMAGES%" (
     exit /b 1
 )
 
-python -m nuitka --disable-console --standalone --enable-plugin=tk-inter --output-dir="build" --include-data-files="source/DejaVuSans.ttf"="DejaVuSans.ttf" --include-data-dir="%TKFILEBROWSER_IMAGES%"="tkfilebrowser\images" "source/main.pyw"
+python -m nuitka --windows-console-mode=disable --standalone --enable-plugin=tk-inter --output-dir="build" --include-data-files="source/DejaVuSans.ttf"="DejaVuSans.ttf" --include-data-dir="%TKFILEBROWSER_IMAGES%"="tkfilebrowser\images" "source/main.pyw"
 rename ".\build\main.dist\main.exe" "SpaceScreensaver.scr"
 pause
